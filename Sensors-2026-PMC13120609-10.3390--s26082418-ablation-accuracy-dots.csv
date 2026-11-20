@@ -1,0 +1,161 @@
+variant,dot,draw_order,x_pt,y_pt,direction_accuracy,x_offset
+w/o Multimodal Market-Sensor Representation,1,45,245.585,405.6784,69.327371,0.063654
+w/o Multimodal Market-Sensor Representation,2,46,232.854,414.1198,68.819388,-0.078825
+w/o Multimodal Market-Sensor Representation,3,47,235.217,403.6713,69.448150,-0.052380
+w/o Multimodal Market-Sensor Representation,4,48,246.505,392.0345,70.148423,0.073947
+w/o Multimodal Market-Sensor Representation,5,49,243.908,415.3946,68.742675,0.044890
+w/o Multimodal Market-Sensor Representation,6,50,249.259,415.3944,68.742688,0.104767
+w/o Multimodal Market-Sensor Representation,7,51,244.122,391.2876,70.193369,0.047284
+w/o Multimodal Market-Sensor Representation,8,52,241.729,402.0794,69.543947,0.020493
+w/o Multimodal Market-Sensor Representation,9,53,229.006,418.5229,68.554419,-0.121897
+w/o Multimodal Market-Sensor Representation,10,54,236.352,405.0689,69.364047,-0.039685
+w/o Multimodal Market-Sensor Representation,11,55,233.604,418.4424,68.559264,-0.070439
+w/o Multimodal Market-Sensor Representation,12,56,233.035,418.4732,68.557415,-0.076803
+w/o Multimodal Market-Sensor Representation,13,57,252.577,409.0651,69.123569,0.141904
+w/o Multimodal Market-Sensor Representation,14,58,237.032,437.7170,67.399375,-0.032070
+w/o Multimodal Market-Sensor Representation,15,59,250.407,435.2129,67.550064,0.117614
+w/o Multimodal Market-Sensor Representation,16,60,243.413,419.7568,68.480169,0.039342
+w/o Multimodal Market-Sensor Representation,17,61,247.800,425.7464,68.119734,0.088444
+w/o Multimodal Market-Sensor Representation,18,62,239.968,408.1041,69.181396,0.000791
+w/o Multimodal Market-Sensor Representation,19,63,241.959,424.3531,68.203579,0.023071
+w/o Multimodal Market-Sensor Representation,20,64,239.697,431.0570,67.800156,-0.002245
+w/o Multimodal Market-Sensor Representation,21,65,231.728,392.7973,70.102519,-0.091427
+w/o Multimodal Market-Sensor Representation,22,66,245.860,415.2832,68.749379,0.066736
+w/o Multimodal Market-Sensor Representation,23,67,234.021,411.3840,68.984022,-0.065768
+w/o Multimodal Market-Sensor Representation,24,68,227.146,431.2224,67.790200,-0.142705
+w/o Multimodal Market-Sensor Representation,25,69,243.797,419.5188,68.494492,0.043642
+w/o Multimodal Market-Sensor Representation,26,70,231.242,410.8071,69.018737,-0.096867
+w/o Multimodal Market-Sensor Representation,27,71,251.704,427.5831,68.009204,0.132138
+w/o Multimodal Market-Sensor Representation,28,72,252.065,407.2872,69.230558,0.136179
+w/o Multimodal Market-Sensor Representation,29,73,251.018,420.2666,68.449489,0.124459
+w/o Multimodal Market-Sensor Representation,30,74,236.417,416.1595,68.696645,-0.038952
+w/o Multimodal Market-Sensor Representation,31,75,226.909,420.2809,68.448634,-0.145363
+w/o Multimodal Market-Sensor Representation,32,76,251.379,387.6574,70.411822,0.128496
+w/o Multimodal Market-Sensor Representation,33,77,237.972,412.4612,68.919202,-0.021545
+w/o Multimodal Market-Sensor Representation,34,78,252.407,426.3430,68.083831,0.139997
+w/o Multimodal Market-Sensor Representation,35,79,252.325,401.3468,69.588035,0.139086
+w/o Multimodal Market-Sensor Representation,36,80,249.360,428.5117,67.953324,0.105903
+w/o Multimodal Market-Sensor Representation,37,81,234.388,409.5051,69.097091,-0.061665
+w/o Multimodal Market-Sensor Representation,38,82,236.817,438.3337,67.362264,-0.034471
+w/o Multimodal Market-Sensor Representation,39,83,249.310,429.9387,67.867451,0.105341
+w/o Multimodal Market-Sensor Representation,40,84,234.990,409.6646,69.087490,-0.054923
+w/o Cross-Modal Fusion Transformer,1,85,320.390,382.3572,70.730773,-0.099152
+w/o Cross-Modal Fusion Transformer,2,86,330.772,389.8963,70.277095,0.017040
+w/o Cross-Modal Fusion Transformer,3,87,340.941,393.7119,70.047482,0.130846
+w/o Cross-Modal Fusion Transformer,4,88,334.505,396.1773,69.899117,0.058809
+w/o Cross-Modal Fusion Transformer,5,89,331.128,411.8300,68.957182,0.021018
+w/o Cross-Modal Fusion Transformer,6,90,318.452,401.7441,69.564124,-0.120847
+w/o Cross-Modal Fusion Transformer,7,91,332.333,398.2982,69.771489,0.034502
+w/o Cross-Modal Fusion Transformer,8,92,342.386,378.1210,70.985697,0.147016
+w/o Cross-Modal Fusion Transformer,9,93,319.602,387.6064,70.414894,-0.107975
+w/o Cross-Modal Fusion Transformer,10,94,329.741,415.6124,68.729567,0.005499
+w/o Cross-Modal Fusion Transformer,11,95,339.366,387.8661,70.399266,0.113212
+w/o Cross-Modal Fusion Transformer,12,96,335.704,397.2938,69.831932,0.072231
+w/o Cross-Modal Fusion Transformer,13,97,334.531,401.1735,69.598461,0.059105
+w/o Cross-Modal Fusion Transformer,14,98,334.678,384.0428,70.629340,0.060745
+w/o Cross-Modal Fusion Transformer,15,99,325.483,378.4683,70.964798,-0.042153
+w/o Cross-Modal Fusion Transformer,16,100,323.717,379.7940,70.885022,-0.061923
+w/o Cross-Modal Fusion Transformer,17,101,337.543,403.3311,69.468623,0.092808
+w/o Cross-Modal Fusion Transformer,18,102,337.563,396.2852,69.892627,0.093034
+w/o Cross-Modal Fusion Transformer,19,103,339.090,387.7707,70.405008,0.110122
+w/o Cross-Modal Fusion Transformer,20,104,340.327,379.2055,70.920434,0.123972
+w/o Cross-Modal Fusion Transformer,21,105,329.554,398.5446,69.756659,0.003403
+w/o Cross-Modal Fusion Transformer,22,106,329.291,394.6426,69.991471,0.000455
+w/o Cross-Modal Fusion Transformer,23,107,337.246,406.8822,69.254930,0.089489
+w/o Cross-Modal Fusion Transformer,24,108,333.270,408.0769,69.183032,0.044989
+w/o Cross-Modal Fusion Transformer,25,109,334.664,381.3727,70.790018,0.060590
+w/o Cross-Modal Fusion Transformer,26,110,337.179,374.1446,71.224990,0.088738
+w/o Cross-Modal Fusion Transformer,27,111,339.704,393.1318,70.082389,0.117002
+w/o Cross-Modal Fusion Transformer,28,112,324.907,378.8335,70.942824,-0.048601
+w/o Cross-Modal Fusion Transformer,29,113,325.915,387.3669,70.429307,-0.037325
+w/o Cross-Modal Fusion Transformer,30,114,318.366,400.7508,69.623901,-0.121805
+w/o Cross-Modal Fusion Transformer,31,115,331.348,387.3701,70.429114,0.023484
+w/o Cross-Modal Fusion Transformer,32,116,316.811,371.7278,71.370427,-0.139217
+w/o Cross-Modal Fusion Transformer,33,117,328.328,392.6508,70.111338,-0.010320
+w/o Cross-Modal Fusion Transformer,34,118,330.393,371.3740,71.391713,0.012794
+w/o Cross-Modal Fusion Transformer,35,119,323.528,427.0015,68.044202,-0.064037
+w/o Cross-Modal Fusion Transformer,36,120,331.685,381.2481,70.797520,0.027250
+w/o Cross-Modal Fusion Transformer,37,121,316.665,391.0173,70.209636,-0.140850
+w/o Cross-Modal Fusion Transformer,38,122,316.848,396.1495,69.900792,-0.138795
+w/o Cross-Modal Fusion Transformer,39,123,337.897,390.9546,70.213406,0.096780
+w/o Cross-Modal Fusion Transformer,40,124,325.502,418.5974,68.549942,-0.041943
+w/o Federated Collaborative Learning,1,125,408.605,374.8214,71.184263,-0.111882
+w/o Federated Collaborative Learning,2,126,419.199,367.1535,71.645691,0.006673
+w/o Federated Collaborative Learning,3,127,425.840,352.2538,72.542315,0.080998
+w/o Federated Collaborative Learning,4,128,410.985,378.7909,70.945384,-0.085254
+w/o Federated Collaborative Learning,5,129,421.896,382.6492,70.713206,0.036867
+w/o Federated Collaborative Learning,6,130,407.487,378.5714,70.958594,-0.124396
+w/o Federated Collaborative Learning,7,131,406.585,359.7316,72.092321,-0.134496
+w/o Federated Collaborative Learning,8,132,419.443,367.5306,71.623000,0.009406
+w/o Federated Collaborative Learning,9,133,419.692,378.9437,70.936191,0.012190
+w/o Federated Collaborative Learning,10,134,422.286,365.0776,71.770613,0.041229
+w/o Federated Collaborative Learning,11,135,424.663,370.6105,71.437662,0.067828
+w/o Federated Collaborative Learning,12,136,431.358,359.0238,72.134916,0.142756
+w/o Federated Collaborative Learning,13,137,419.039,381.2342,70.798357,0.004890
+w/o Federated Collaborative Learning,14,138,413.857,376.2570,71.097870,-0.053113
+w/o Federated Collaborative Learning,15,139,426.515,377.1137,71.046313,0.088556
+w/o Federated Collaborative Learning,16,140,412.459,391.3571,70.189187,-0.068750
+w/o Federated Collaborative Learning,17,141,416.966,367.9644,71.596896,-0.018309
+w/o Federated Collaborative Learning,18,142,407.303,368.4305,71.568844,-0.126463
+w/o Federated Collaborative Learning,19,143,405.879,371.8330,71.364091,-0.142395
+w/o Federated Collaborative Learning,20,144,431.004,375.0196,71.172331,0.138795
+w/o Federated Collaborative Learning,21,145,427.608,390.7170,70.227703,0.100794
+w/o Federated Collaborative Learning,22,146,423.856,377.4931,71.023484,0.058792
+w/o Federated Collaborative Learning,23,147,416.162,376.4571,71.085828,-0.027314
+w/o Federated Collaborative Learning,24,148,409.845,382.5666,70.718177,-0.098012
+w/o Federated Collaborative Learning,25,149,409.393,374.0452,71.230971,-0.103069
+w/o Federated Collaborative Learning,26,150,411.907,366.5295,71.683241,-0.074927
+w/o Federated Collaborative Learning,27,151,419.922,346.8260,72.868949,0.014768
+w/o Federated Collaborative Learning,28,152,424.355,369.5802,71.499663,0.064378
+w/o Federated Collaborative Learning,29,153,422.896,368.4771,71.566040,0.048059
+w/o Federated Collaborative Learning,30,154,412.703,372.8907,71.300443,-0.066020
+w/o Federated Collaborative Learning,31,155,430.795,397.4093,69.824983,0.136459
+w/o Federated Collaborative Learning,32,156,424.979,372.2535,71.338788,0.071369
+w/o Federated Collaborative Learning,33,157,420.059,371.1003,71.408183,0.016306
+w/o Federated Collaborative Learning,34,158,421.597,339.1546,73.330592,0.033516
+w/o Federated Collaborative Learning,35,159,416.447,374.4583,71.206109,-0.024120
+w/o Federated Collaborative Learning,36,160,411.840,367.8923,71.601236,-0.075681
+w/o Federated Collaborative Learning,37,161,414.742,372.3625,71.332228,-0.043209
+w/o Federated Collaborative Learning,38,162,425.514,387.4375,70.425055,0.077354
+w/o Federated Collaborative Learning,39,163,405.585,356.7083,72.274256,-0.145682
+w/o Federated Collaborative Learning,40,164,408.311,361.9048,71.961544,-0.115178
+FMST (Full Model),1,165,495.785,308.2088,75.192826,-0.136199
+FMST (Full Model),2,166,495.644,330.8142,73.832491,-0.137781
+FMST (Full Model),3,167,517.483,300.0760,75.682237,0.106638
+FMST (Full Model),4,168,513.414,337.3611,73.438519,0.061098
+FMST (Full Model),5,169,507.262,310.9231,75.029485,-0.007748
+FMST (Full Model),6,170,497.174,289.6048,76.312364,-0.120649
+FMST (Full Model),7,171,507.730,331.8931,73.767570,-0.002515
+FMST (Full Model),8,172,507.244,326.2532,74.106961,-0.007958
+FMST (Full Model),9,173,499.195,317.4000,74.639721,-0.098039
+FMST (Full Model),10,174,506.182,325.4180,74.157220,-0.019844
+FMST (Full Model),11,175,505.234,339.3394,73.319469,-0.030448
+FMST (Full Model),12,176,511.060,317.8133,74.614850,0.034756
+FMST (Full Model),13,177,511.576,332.8471,73.710156,0.040529
+FMST (Full Model),14,178,495.766,312.4288,74.938874,-0.136408
+FMST (Full Model),15,179,504.594,330.9477,73.824462,-0.037616
+FMST (Full Model),16,180,511.329,298.1199,75.799948,0.037759
+FMST (Full Model),17,181,508.039,329.1374,73.933399,0.000941
+FMST (Full Model),18,182,517.511,323.0063,74.302352,0.106948
+FMST (Full Model),19,183,512.209,307.9099,75.210814,0.047609
+FMST (Full Model),20,184,498.919,335.0880,73.575308,-0.101119
+FMST (Full Model),21,185,496.444,315.7009,74.741968,-0.128829
+FMST (Full Model),22,186,511.772,301.3476,75.605715,0.042727
+FMST (Full Model),23,187,495.263,340.0948,73.274014,-0.142046
+FMST (Full Model),24,188,510.254,316.2703,74.707707,0.025733
+FMST (Full Model),25,189,519.755,315.2699,74.767907,0.132070
+FMST (Full Model),26,190,509.978,308.3312,75.185458,0.022643
+FMST (Full Model),27,191,504.957,335.1689,73.570440,-0.033548
+FMST (Full Model),28,192,511.796,336.2790,73.503635,0.042988
+FMST (Full Model),29,193,506.836,311.7861,74.977554,-0.012523
+FMST (Full Model),30,194,509.178,314.7767,74.797588,0.013686
+FMST (Full Model),31,195,519.789,315.3947,74.760394,0.132441
+FMST (Full Model),32,196,504.902,314.1191,74.837158,-0.034168
+FMST (Full Model),33,197,520.317,327.7651,74.015979,0.138359
+FMST (Full Model),34,198,518.821,315.6372,74.745801,0.121607
+FMST (Full Model),35,199,499.800,314.8287,74.794456,-0.091261
+FMST (Full Model),36,200,496.411,328.2215,73.988517,-0.129190
+FMST (Full Model),37,201,497.253,293.9211,76.052617,-0.119765
+FMST (Full Model),38,202,495.040,312.4257,74.939063,-0.144532
+FMST (Full Model),39,203,497.084,334.5621,73.606954,-0.121666
+FMST (Full Model),40,204,512.860,309.9966,75.085240,0.054903

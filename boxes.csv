@@ -1,0 +1,5 @@
+variant,x_centre_pt,median,box_q1,box_q3,whisker_low,whisker_high
+w/o Multimodal Market-Sensor Representation,239.897,68.74268,68.18262,69.19369,67.36226,70.41182
+w/o Cross-Modal Fusion Transformer,329.250,70.16049,69.72347,70.74559,68.54995,71.39172
+w/o Federated Collaborative Learning,418.602,71.33551,71.00726,71.62867,70.18919,72.54232
+FMST (Full Model),507.955,74.72484,73.83048,74.99054,73.27401,76.31237
